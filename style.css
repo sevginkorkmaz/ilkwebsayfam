@@ -1,0 +1,19 @@
+body {
+  background-color: rgb(172, 197, 238);
+  font-family: "Lucida Console", "Courier New", monospace;
+}
+li {
+  list-style-type: square;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: darkblue;
+}
+
+p {
+  font-size: 16px;
+}
